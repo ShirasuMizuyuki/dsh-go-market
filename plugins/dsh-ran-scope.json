@@ -1,0 +1,30 @@
+{
+  "name": "dsh-ran-scope",
+  "version": "0.1.0",
+  "title": {
+    "zh": "蓝镜",
+    "en": "Ran Scope"
+  },
+  "summary": {
+    "zh": "上下文占用、每轮缓存命中、压缩与历史摘要、项目记忆与向量检索、Token 用量与费用明细，带手机原生状态条与四个面板。",
+    "en": "Context occupancy, per-turn cache hits, compaction and history summaries, project memory, embedding search, token usage and cost, with a native status strip and four panels."
+  },
+  "category": "memory",
+  "tags": [
+    "context",
+    "long-memory",
+    "quota"
+  ],
+  "keywords": [
+    "上下文",
+    "缓存命中",
+    "Token用量",
+    "费用",
+    "压缩",
+    "记忆",
+    "向量检索",
+    "context"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/ShirasuMizuyuki/dsh-ran-scope"
+}
